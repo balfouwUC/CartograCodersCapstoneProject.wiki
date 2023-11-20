@@ -69,7 +69,8 @@ their own maps, whether these be maps of a campus or event venue, or a fictional
 **Evidence of Work**
 *William*
 - *Assignments 1-9*- 10 hours
-- *Research on mapmaking software*- 5 hours
+- *Research on mapmaking software*- 5 hours 
+ - [*Examples of maps I made in researching*](https://drive.google.com/drive/folders/1KlxyCvFwPUup_kIsK5FGuDeTE9l-FAVi)
 - *Research on js libraries*- 1 hour
 - *Initial Commits and repository setup*- 2 hours
 - *Homepage Styling and MapController*- 2 hours
