@@ -3,7 +3,7 @@
 
 ---
 ## Table of Contents:
-1. [Team Details and Abstract](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki/_new#1-team-details-and-abstract)
+1. [Team Details and Abstract](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#1-team-details-and-abstract)
 2. [Project Description](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki/_new#2-project-description)
 3. [User Stories and Design Diagrams](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki/_new#3-user-stories-and-design-diagrams)
 4. [Project Tasks and Timeline](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki/_new#4-project-tasks-and-timeline)
