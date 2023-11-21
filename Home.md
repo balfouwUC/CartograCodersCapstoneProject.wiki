@@ -76,6 +76,7 @@ their own maps, whether these be maps of a campus or event venue, or a fictional
 - *Initial Commits and repository setup*- 2 hours
 - *Homepage Styling and MapController*- 2 hours
 - *Map Index Layout*- 5 hours
+- *Add Basic Drawing Tools to Project*- 2 hours
 - **Total**- 45 hours
 
 
