@@ -78,6 +78,7 @@ their own maps, whether these be maps of a campus or event venue, or a fictional
 - *Map Index Layout*- 5 hours
 - *Add Basic Drawing Tools to Project*- 3 hours
 - *Add Line Drawing and Eraser Tools*- 2 hours
+- *Add Basic Text Tools*- 2 hours
 - **Total**- 45 hours
 
 
