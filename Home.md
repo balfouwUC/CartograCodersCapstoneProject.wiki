@@ -122,5 +122,5 @@ You can find each of our Self-Assessment Essays [here](https://github.com/balfou
 - [You can find the investigative interviews here](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki/Investigative-Interviews)
 - *Initial Set Up of MySQL* ~ 1 hour
 - *Getting MySQL Database to connect to the application* ~ 10 hours
-- *Creating Database Structure* ~ 3 hours
+- *Creating Database Structure* ~ 4 hours
 - **Total**: 45 hours
