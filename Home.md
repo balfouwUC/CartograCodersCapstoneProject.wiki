@@ -131,6 +131,8 @@ You can find the professional biographies of each of our group members [here](ht
 
 ### 9. Budget
 
+There have not been any purchases made for this project, nor do we forsee there being any in the future. We have been exclusively been using free software to develop this project.
+
 ---
 
 ### 10. Appendix
