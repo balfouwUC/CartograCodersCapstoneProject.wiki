@@ -72,7 +72,7 @@ You can find each of our Self-Assessment Essays [here](https://github.com/balfou
 - [paper.js](http://paperjs.org/)
 - [ASP.NET v6](https://learn.microsoft.com/en-us/aspnet/core/?view=aspnetcore-8.0)
 
-**Evidence of Work**\n
+**Evidence of Work**
 *William*
 - *Assignments 1-9*- 10 hours
 - *Assignment 10*- 2 hours
@@ -88,6 +88,7 @@ You can find each of our Self-Assessment Essays [here](https://github.com/balfou
 - *Beautify Basic Text and Drawing Tools*- 1 hour
 - **Total**- 45 hours
 
+**Evidence of Work**
 *Elijah*
 - *Assignments 1-9* ~ 10 hours
 - *Assignment 10* ~ 2 hours
