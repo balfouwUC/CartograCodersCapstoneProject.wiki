@@ -82,6 +82,8 @@ You can find each of our Self-Assessment Essays [here](https://github.com/balfou
 
 ### 8. Professional Biographies
 
+You can find the professional biographies of each of our group members [here](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki/Professional-Biographies)!
+
 ---
 
 ### 9. Budget
