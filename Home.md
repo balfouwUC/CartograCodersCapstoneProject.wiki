@@ -72,7 +72,7 @@ You can find each of our Self-Assessment Essays [here](https://github.com/balfou
 - [paper.js](http://paperjs.org/)
 - [ASP.NET v6](https://learn.microsoft.com/en-us/aspnet/core/?view=aspnetcore-8.0)
 
-**Evidence of Work**
+**Evidence of Work**\n
 *William*
 - *Assignments 1-9*- 10 hours
 - *Assignment 10*- 2 hours
@@ -88,4 +88,15 @@ You can find each of our Self-Assessment Essays [here](https://github.com/balfou
 - *Beautify Basic Text and Drawing Tools*- 1 hour
 - **Total**- 45 hours
 
-
+*Elijah*
+- *Assignments 1-9* ~ 10 hours
+- *Assignment 10* ~ 1 hour
+- *Project Meetings W Advisor* - 1 hour
+- *Project Meetings W Group* - 3 hours
+- *Database Research* ~ 3 hours
+- *Research on js Libraries* ~ 2 hours
+- *Initial Local Project Setup & Debugging* ~ 1 hour
+- *Mapmaking Softwares Interviews and Feedback* - 5 hours
+- You can find the investigative interviews [here](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki/Investigative-Interviews)
+- *Setting Up MySQL Database* ~ 2 hours
+- *Getting MySQL Database to connect to the application* ~ 8 hours
