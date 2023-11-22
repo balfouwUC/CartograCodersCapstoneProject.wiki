@@ -35,6 +35,27 @@ their own maps, whether these be maps of a campus or event venue, or a fictional
 
 ### 3. User Stories and Design Diagrams
 
+**User Stories: **
+
+- As an author, I want to create a detailed, original map from scratch so that I can keep track of my storytelling and narrative better. 
+- As a map designer, I want to be able to add multiple layers of information depending on zooming in and out, so that I can easily display differing levels of detail. 
+- As a game developer, I want to be able to keep track of locations in a world I have created and the details and events at each location. 
+- As an educator, I want to be able to view a location in more detail to coincide with my current lesson.
+
+**Design Diagrams: **
+
+_Design 0:_ The highest-level work flow of our app would be the below image: a user logs into the app and uploads the background image they want to use for the map, then adds any further information such as coloring, labels, icons, etc to the map until they have a finished product.
+
+![D0 Diagram](https://i.imgur.com/FAOkVc3.png)
+
+_Design 1:_ When a user adds map data, there would be many steps to this process, such as finding locations for the data, and informational variables. Afterwards, the data entered by the user must be saved so it can be reassessed by the user.
+
+![D1 Diagram](https://i.imgur.com/5bmchn8.png)
+
+_Design 2:_ Below is a basic mockup of what the map creation page could look like.
+
+![D2 Diagram](https://i.imgur.com/vXJKMLr.png)
+
 ---
 
 ### 4. Project Tasks and Timeline
