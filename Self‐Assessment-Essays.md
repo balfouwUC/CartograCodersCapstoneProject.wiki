@@ -1,6 +1,6 @@
-### William
+# William
 
-### Elijah
+# Elijah
 
 As a team, we are still defining what exactly our project will look like, but our initial idea is to create a map-making software that allows users to create different levels of detail and information as the user scrolls around and zooms in or out on the map, similar to how Google Maps functions. An example of how this software would function is that the user could upload a map of UC’s campus, choosing what information they want to display at the most zoomed-out level, such as a label for Main Street, the football stadium, Sigma Sigma Commons, etc. Then, as you zoom in, you could add more labels, maybe for each individual building and outdoor space. And finally, perhaps once you zoom in enough on one building, the map shifts to show an indoor map of the building, and then shows labels for each room/floor. From my personal perspective, this project is all about creating something I might actually use in my regular day-to-day life, and something that uses the skills and techniques that I have learned throughout my years here at UC. I spent my first year in Civil Engineering, and really liked the part of that where we got to draw and create maps, and in my studies of Computer Science and my co-ops, I have really enjoyed working on front ends and displays, and that is why this project interested me.
 
@@ -13,4 +13,4 @@ My biggest motivation for doing this project is simply that I will enjoy actuall
 What I really hope to see is a finished product that is usable. In my opinion, it is okay if it doesn’t end up having every bell and whistle we may want to add to the system. As long as it is able to do the basics of what we set out to do: allow users to create their own interactable maps, I will consider it an achievement, simply because I have never created something as ambitious as that. Of course, you can always decide to never really be done with a project, you can always think of and dream about new features to add to a system, and I would certainly love it if we are able to add some extra things to the system, but I will know that we have succeeded when the application works.
 
 
-### Natania
+# Natania
