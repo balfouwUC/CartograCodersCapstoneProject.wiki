@@ -43,6 +43,8 @@ their own maps, whether these be maps of a campus or event venue, or a fictional
 
 ### 5. ABET Concerns Essay
 
+For the most part, we believe our project, a mapmaking software, will not have too many legal, ethical, or environmental concerns. It will be a simple software for anyone to use individually that will not contain any kind of file sharing, cross-user interactions, or great resource-heavy maintenance. However, every project, no matter the size, has to come with some kind of constraints. First of all, we are a group of college students, so we are heavily restricted in what kind of software and tools we can use in developing this project. We will need to use only free-to-use languages, software, and tools to create the product. Additionally, we need to be aware of the possible security risks, because the software will involve uploading and downloading files. So while for the most part there is little risk in our software, we will need to be thoughtful about how we implement those features and where possible intrusion points might be. Finally, our final product could be considered a public service, since it will be free and open to anyone to use. Because of this, we need to make sure that the software is easy to use, accessible, and culturally sensitive to any possible users. Overall, we believe our project’s biggest constraint is time and effort, but we also have to take into account the possible economic, social, and security constraints that may arise.
+
 ---
 
 ### 6. PPT Slideshow
