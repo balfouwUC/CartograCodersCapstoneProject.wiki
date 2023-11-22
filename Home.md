@@ -49,6 +49,8 @@ For the most part, we believe our project, a mapmaking software, will not have t
 
 ### 6. PPT Slideshow
 
+You can find our PPT slideshow [here](https://docs.google.com/presentation/d/1lFoAVyc0yNJFEMrHbqUJi_CA0COhQqvR69qh0hNYpkI/present?slide=id.p)!
+
 ---
 
 ### 7. Self-Assessment Essays
