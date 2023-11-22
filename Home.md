@@ -42,7 +42,7 @@ their own maps, whether these be maps of a campus or event venue, or a fictional
 - As a game developer, I want to be able to keep track of locations in a world I have created and the details and events at each location. 
 - As an educator, I want to be able to view a location in more detail to coincide with my current lesson.
 
-**Design Diagrams: **
+**Design Diagrams:**
 
 _Design 0:_ The highest-level work flow of our app would be the below image: a user logs into the app and uploads the background image they want to use for the map, then adds any further information such as coloring, labels, icons, etc to the map until they have a finished product.
 
