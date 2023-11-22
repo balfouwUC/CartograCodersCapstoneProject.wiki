@@ -53,6 +53,8 @@ For the most part, we believe our project, a mapmaking software, will not have t
 
 ### 7. Self-Assessment Essays
 
+You can find each of our Self-Assessment Essays [here](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki/Self%E2%80%90Assessment-Essays)!
+
 ---
 
 ### 8. Professional Biographies
