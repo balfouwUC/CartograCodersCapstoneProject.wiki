@@ -60,6 +60,49 @@ _Design 2:_ Below is a basic mockup of what the map creation page could look lik
 
 ### 4. Project Tasks and Timeline
 
+_**Task List:**_
+- Research existing types of mapmaking and design softwares - Eli
+- Investigate, through interviews and user feedback, what works and what doesn't regarding these softwares. - Eli
+- Build a rough outline of the UI that contains all desired inputs- William
+- Determine the necessary and appropriate drawing tools to create new maps and edit existing ones - William
+- Develop the drawing tools necessary to create an original map or edit an existing map - William
+- Develop the layering tools that allow a user to decide what is shown on a map based on zoom level or other factors - William
+- Test the drawing and layering tools - Natania
+- Determine the way that files should be input/output and stored -Natania
+- Develop the file I/O tools necessary to import and export maps - Natania 
+- Test the I/O tools - William
+- Design a database and/or structure that can be used to store existing maps - Eli
+- Develop the above database structure - Eli
+- Test the database/data structure - Natania 
+- Create tools to teach the user how to use the software - Natania 
+- Document the code to ensure that it is more readable and scalable - Eli
+
+**_Timeline:_**
+
+- Research existing types of mapmaking and design softwares: 10/01 -> 12/01 
+- Investigate, through interviews and user feedback, what works and what doesn't regarding these softwares: 11/01 -> 12/15 
+- Build a rough outline of the UI that contains all desired inputs: 10/01 -> 12/01 
+- Determine the necessary and appropriate drawing tools to create new maps and edit existing ones: 10/01 -> 11/01 
+- Develop the drawing tools necessary to create an original map or edit an existing map: 12/01 -> 02/01 
+- Develop the layering tools that allow a user to decide what is shown on a map based on zoom level or other factors: 01/01 -> 03/01 
+- Test the drawing and layering tools: 02/15 -> 04/01 
+- Determine the way that files should be input/output and stored: 10/01 -> 12/01 
+- Develop the file I/O tools necessary to import and export maps: 12/01 -> 03/01 
+- Test the I/O tools: 02/15 -> 04/01 
+- Design a database and/or structure that can be used to store existing maps: 11/01 -> 01/01 
+- Develop the above database structure: 01/01 -> 03/01 
+- Test the database/data structure: 02/15 -> 04/01 
+- Create tools to teach the user how to use the software 03/01 -> 04/15 
+- Document the code to ensure that it is more readable and scalable: 03/01 -> 04/15
+
+**_Effort Matrix:_**
+
+_William:_ Build a rough outline of the UI that contains all desired inputs - 10% Determine the necessary and appropriate drawing tools to create new maps and edit existing ones - 10% Develop the drawing tools necessary to create an original map or edit an existing map - 40% Develop the layering tools that allow a user to decide what is shown on a map based on zoom level or other factors - 35% Test the I/O tools - 5%
+
+_Eli:_ Research existing types of mapmaking and design softwares - 5% Investigate, through interviews and user feedback, what works and what doesn't regarding these softwares. - 15% Design a database and/or structure that can be used to store existing maps - 20% Develop the above database structure - 40% Document the code to ensure that it is more readable and scalable - 20%
+
+_Natania:_ Test the drawing and layering tools - 5% Determine the way that files should be input/output and stored - 20% Develop the file I/O tools necessary to import and export maps - 40% Test the database/data structure - 5% Create tools to teach the user how to use the software - 30%
+
 ---
 
 ### 5. ABET Concerns Essay
