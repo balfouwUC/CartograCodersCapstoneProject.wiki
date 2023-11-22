@@ -90,7 +90,7 @@ You can find each of our Self-Assessment Essays [here](https://github.com/balfou
 
 *Elijah*
 - *Assignments 1-9* ~ 10 hours
-- *Assignment 10* ~ 1 hour
+- *Assignment 10* ~ 2 hours
 - *Project Meetings W Advisor* - 1 hour
 - *Project Meetings W Group* - 3 hours
 - *Database Research* ~ 3 hours
