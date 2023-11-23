@@ -144,6 +144,8 @@ There have not been any purchases made for this project, nor do we forsee there 
 *William*
 - *Assignments 1-9*- 10 hours
 - *Assignment 10*- 2 hours
+- *Project Meetings W Advisor* - 1 hour
+- *Project Meetings W Group* - 3 hours
 - *Research on mapmaking software*- 5 hours 
  - [*Examples of maps I made in researching*](https://drive.google.com/drive/folders/1KlxyCvFwPUup_kIsK5FGuDeTE9l-FAVi)
 - *Research on js libraries*- 1 hour
