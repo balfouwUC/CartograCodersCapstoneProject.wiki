@@ -158,6 +158,7 @@ There have not been any purchases made for this project, nor do we forsee there 
 - *Add Line Drawing and Eraser Tools*- 2 hours
 - *Add Basic Text Tools*- 2 hours
 - *Beautify Basic Text and Drawing Tools*- 2 hour
+- *Add customizable palettes*- 2 hours
 - **Total**- 45 hours
 
 **Evidence of Work**
