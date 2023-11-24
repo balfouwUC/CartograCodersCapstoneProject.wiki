@@ -146,6 +146,8 @@ There have not been any purchases made for this project, nor do we forsee there 
 - *Assignment 10*- 2 hours
 - *Project Meetings W Advisor* - 1 hour
 - *Project Meetings W Group* - 3 hours
+- *Interviews* - 1 hour
+ - [*Interview Results*](https://docs.google.com/document/d/1i7Ndmqehqvp0_hsGiH8HCh2Ql2_9ruu2M6wMhrfh7VQ/edit)
 - *Research on mapmaking software*- 5 hours 
  - [*Examples of maps I made in researching*](https://drive.google.com/drive/folders/1KlxyCvFwPUup_kIsK5FGuDeTE9l-FAVi)
 - *Research on js libraries*- 1 hour
