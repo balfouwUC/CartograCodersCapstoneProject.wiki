@@ -139,6 +139,7 @@ There have not been any purchases made for this project, nor do we forsee there 
 **References**
 - [paper.js](http://paperjs.org/)
 - [ASP.NET v6](https://learn.microsoft.com/en-us/aspnet/core/?view=aspnetcore-8.0)
+- [Pan and Zoom functions adapted from here](https://codepen.io/hichem147/pen/dExxNK)
 
 **Evidence of Work**
 *William*
