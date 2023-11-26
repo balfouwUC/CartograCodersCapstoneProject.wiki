@@ -178,3 +178,10 @@ There have not been any purchases made for this project, nor do we forsee there 
 - *Getting MySQL Database to connect to the application* ~ 10 hours
 - *Creating Database Structure* ~ 4 hours
 - **Total**: 45 hours
+
+**Evidence of Work**
+*Natania*
+- *Assignments 1-9* ~ 10 Hours
+- *Project Meetings with Advisor* - 2 hours
+- *Project Meetings with Group* - 3 hours
+- *(Most of this semester's work is slated to be completed throughout the month of December, will be updated as progression is made)*
