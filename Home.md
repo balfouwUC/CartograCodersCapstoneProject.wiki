@@ -25,11 +25,13 @@ We intend to create a layered mapmaking software to assist those looking for a b
 Take a standard navigation app, such as Google Maps or Ways. These applications will resize and restructure information as the user pans and zooms around the map. 
 As this takes place, some information will even be hidden and revealed to the user contextually, based on the size. For example, highways may be shown on the map at full size,
 but smaller streets may not be shown until the scale of the map reaches a certain point. The aim of this project is to give the same power to those looking to create 
-their own maps, whether these be maps of a campus or event venue, or a fictional place to be used by a writer or artist.
+their own maps, whether these be maps of real-life locations such as a university campus or an event venue, or a fictional place to be used by a writer or artist.
 
 ---
 
 ### 2. Project Description
+
+The abstract of our project is written above in section 1. We wanted to do this project because we were looking for a specific collection of features that we felt like we could not find anywhere else. We wished there was a software product that allowed us to not only create and draw the base background of our map, but also allowed us to add all of the secondary details such as icons and text tags that could be displayed dynamically depending on the current magnification view level. Each of us on the team have worked in software development in the past, specifically using MVC .NET to create web applications, and we all have a personal interest in mapmaking, so we feel we had the opportunity to bring this idea to life.
 
 ---
 
