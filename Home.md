@@ -85,7 +85,7 @@ _**Task List:**_
 - Investigate, through interviews and user feedback, what works and what doesn't regarding these softwares: 11/01 -> 12/15 
 - Build a rough outline of the UI that contains all desired inputs: 10/01 -> 12/01 
 - Determine the necessary and appropriate drawing tools to create new maps and edit existing ones: 10/01 -> 11/01 
-- Develop the drawing tools necessary to create an original map or edit an existing map: 12/01 -> 02/01 
+- Develop the drawing tools necessary to create an original map or edit an existing map: 11/01 -> 02/01 
 - Develop the layering tools that allow a user to decide what is shown on a map based on zoom level or other factors: 01/01 -> 03/01 
 - Test the drawing and layering tools: 02/15 -> 04/01 
 - Determine the way that files should be input/output and stored: 10/01 -> 12/01 
@@ -133,7 +133,7 @@ You can find the professional biographies of each of our group members [here](ht
 
 ### 9. Budget
 
-There have not been any purchases made for this project, nor do we forsee there being any in the future. We have been exclusively been using free software to develop this project.
+There have not been any purchases made for this project, nor do we foresee there being any in the future. We have been exclusively been using free software to develop this project.
 
 ---
 
