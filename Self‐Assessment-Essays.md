@@ -36,6 +36,7 @@ Judging my personal contribution is a difficult thing to measure. While naturall
 pulling my own weight, attending meetings, etc., this is far more personal to me. Really, what I will
 measure my success by is how happy I can be with the final product. Will it be useful, will it have all the
 features that we scope out, and (more importantly), will all those features work? Thus far, I feel as though my success has been mixed. To truly feel happy with what I have done, I want the drawing tools to be significantly improved, in terms of ease of use and effectiveness, and many key facets of the project have yet to be started, until I can truly be happy with that.
+
 ---
 # Elijah
 
@@ -48,5 +49,6 @@ As for my co-ops, I feel that they prepared me well for this project. I spent on
 My biggest motivation for doing this project is simply that I will enjoy actually using this application if we are able to finish it. I would love to be able to create better maps of places I go frequently, like having a better, more interactive map of UC’s campus. Additionally, this application would be extremely useful in my own personal hobbies. I play a lot of Dungeons & Dragons and other TTRPGs, and am on the exec board of the Dungeons & Bearcats club here at UC. An application where I can upload a fantasy map I create or find online and make something interactive that I and my players can use while we play sounds like a dream. And, if we are able to publish this application, being able to provide that resource to everyone in the club would be very rewarding and fulfilling. 
 
 What I really hope to see is a finished product that is usable. In my opinion, it is okay if it doesn’t end up having every bell and whistle we may want to add to the system. As long as it is able to do the basics of what we set out to do: allow users to create their own interactable maps, I will consider it an achievement, simply because I have never created something as ambitious as that. Of course, you can always decide to never really be done with a project, you can always think of and dream about new features to add to a system, and I would certainly love it if we are able to add some extra things to the system, but I will know that we have succeeded when the application works.
+
 ---
 # Natania
