@@ -99,9 +99,9 @@ _**Task List:**_
 
 **_Effort Matrix:_**
 
-_William:_ Build a rough outline of the UI that contains all desired inputs - 10% Determine the necessary and appropriate drawing tools to create new maps and edit existing ones - 10% Develop the drawing tools necessary to create an original map or edit an existing map - 40% Develop the layering tools that allow a user to decide what is shown on a map based on zoom level or other factors - 35% Test the I/O tools - 5%
+_William:_ Build a rough outline of the UI that contains all desired inputs - 100% Determine the necessary and appropriate drawing tools to create new maps and edit existing ones - 40% Develop the drawing tools necessary to create an original map or edit an existing map - 40% Develop the layering tools that allow a user to decide what is shown on a map based on zoom level or other factors - 50% Test the I/O tools - 5%
 
-_Eli:_ Research existing types of mapmaking and design softwares - 5% Investigate, through interviews and user feedback, what works and what doesn't regarding these softwares. - 15% Design a database and/or structure that can be used to store existing maps - 20% Develop the above database structure - 40% Document the code to ensure that it is more readable and scalable - 20%
+_Eli:_ Research existing types of mapmaking and design softwares - 100% Investigate, through interviews and user feedback, what works and what doesn't regarding these softwares. - 100% Design a database and/or structure that can be used to store existing maps - 50% Develop the above database structure - 30% Document the code to ensure that it is more readable and scalable - 20%
 
 _Natania:_ Test the drawing and layering tools - 5% Determine the way that files should be input/output and stored - 20% Develop the file I/O tools necessary to import and export maps - 40% Test the database/data structure - 5% Create tools to teach the user how to use the software - 30%
 
@@ -172,13 +172,14 @@ There have not been any purchases made for this project, nor do we foresee there
 - *Project Meetings W Advisor* - 1 hour
 - *Project Meetings W Group* - 3 hours
 - *Database Research* ~ 3 hours
-- *Research on js Libraries* ~ 2 hours
+- *Research on js Libraries* ~ 3 hours
 - *Initial Local Project Setup & Debugging* ~ 1 hour
 - *Mapmaking Softwares Interviews and Feedback* - 5 hours
 - [You can find the investigative interviews here](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki/Investigative-Interviews)
-- *Initial Set Up of MySQL* ~ 1 hour
-- *Getting MySQL Database to connect to the application* ~ 10 hours
+- *Initial Set Up of MySQL* ~ 2 hours
+- *Getting MySQL Database to connect to the application* ~ 11 hours
 - *Creating Database Structure* ~ 4 hours
+- _*Database work can be found in the TestingDatabase branch of the Github Repository_
 - **Total**: 45 hours
 
 **Evidence of Work**
