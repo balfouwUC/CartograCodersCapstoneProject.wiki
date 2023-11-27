@@ -18,8 +18,6 @@ balfouwc@mail.uc.edu | linkedin.com/in/william-balfour-66a5971a4/
 	- Designed and developed for databases using MySQL
 	- Communicated with customers both via call and email to produce a more effective product
 
----
-
 ***
 
 # Elijah Hoorman
