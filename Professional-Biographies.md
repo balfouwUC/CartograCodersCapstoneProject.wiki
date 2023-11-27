@@ -59,3 +59,28 @@ balfouwc@mail.uc.edu | linkedin.com/in/william-balfour-66a5971a4/
 ***
 
 # Natania Wittman
+### Contact Info: Natania Wittman (ngwittma@gmail.com)
+
+## Co-op Experiences:
+- Programming Engineer, The Modal Shop (2 Semesters)
+- Educated myself on a new program
+- Utilized LabWindows to update existing programs to work alongside company applications
+- Tested software updates and detailed reports of bugs, errors, and improvements
+- Learned and made use of specialized softwares used within the company
+- IT Helpdesk, Ohio National Financial Services (1 Semester)
+- Provided IT assistance to clients frequently and in a timely manner
+- Maintained reports of issues and solutions
+- Self-Designed; Game Design (1 Semester)
+- Utilized Unity engine to create a prototype from scratch
+- Used Blender for purposed of modeling, animation, and graphics
+- Implemented C# scripts to communicate with Unity engine
+
+## Skills/Experience Areas:
+- Programming: C++, Python, C#, VBA
+- Operating Systems: Ubuntu Linux, Windows
+- Other Applications: LabView, LabWindows, Excel, Blender, Unity
+
+## Areas of Interest:
+- Game Design
+- Robotics
+- Entertainment
