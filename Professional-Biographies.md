@@ -1,5 +1,25 @@
 # William Balfour
+---
 
+## Contact info
+balfouwc@mail.uc.edu | linkedin.com/in/william-balfour-66a5971a4/
+
+---
+
+##Co-op Work Experience
+- **NDC Technologies,** Software Developer, 08/21-05/21
+	- Worked with team to produce web applications using Angular JS
+	- Created desktop applications using Python and C#, including APIs and programs that interfaced with integrated systems
+	- Documented various computer programs, including REST documentation
+- **CADTalk,** Developer Co-op, 05/22-08/22
+	- Developed desktop applications using C# 
+	- Used various tools to assist in program development, including git source control, and NUnit library for C# unit tests
+- **Learn21,** Software Analyst Co-op, 08/22-Present
+	- Developed .net core and framework web applications using a stack including C#, Javascript, html, and css
+	- Designed and developed for databases using MySQL
+	- Communicated with customers both via call and email to produce a more effective product
+
+---
 
 ***
 
