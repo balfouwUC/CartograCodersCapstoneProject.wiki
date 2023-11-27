@@ -1,5 +1,4 @@
 # William Balfour
----
 
 ## Contact info
 balfouwc@mail.uc.edu | linkedin.com/in/william-balfour-66a5971a4/
