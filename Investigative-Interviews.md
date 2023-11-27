@@ -12,25 +12,25 @@ The main responses for what participants used mapmaking softwares for were: Dung
 
 For the In-Person Interview, I sat down with two of my friends, Sam and Ben, and first asked them a series of questions related to mapmaking software. The questions and their answers have been summarized (I conducted these interviews in person and did not record them, but took notes on their responses).
 
-**_What do you use mapmaking software for?_**
+- **_What do you use mapmaking software for?_**
 
 Sam uses mapmaking software mostly for creating maps for his various Dungeons & Dragons campaigns and also for personal worldbuilding projects. He creates fictional world and regional maps, as well as battle maps with grid lines, obstacles, player characters, and enemies. 
 
 Ben uses mapmaking software largely for personal creative pursuits in his free time, not specifically for any purpose other than creative thought and experimentation.
 
-**_What mapmaking software applications do you use the most, and what do you use them for?_**
+- **_What mapmaking software applications do you use the most, and what do you use them for?_**
 
 Sam uses a couple of different mapmaking tools depending on what he is looking to make. If he is currently making a world or regional map, he will most often use Inkarnate. However, if he is looking to make a battle map, he will use Dungeon Scrawl.
 
 Ben mostly uses Inkarnate and Affinity Designer to make world, regional, and city maps of fictional locations, though he sometimes pulls in real-world maps, tracing and altering them as he wishes. 
 
-**_Pick one software you use and please tell me, what is your favorite thing about it?_**
+- **_Pick one software you use and please tell me, what is your favorite thing about it?_**
 
 Sam says that while Inkarnate is great for regional maps, it has most of its features locked behind a paywall. The good thing about Dungeon Scrawl is that while it does also have a paid version, a much higher percentage of its features are free for the public to use without a paid subscription. Additionally, it often takes him a lot of time to get a map he is happy with in Inkarnate, meanwhile, he can be ready to print a battle map from Dungeon Scrawl within just a few minutes. It is very easy to use and efficient with what it does. It has plenty of free assets to use to customize the maps, which really helps him make every map unique.
 
 Ben has the full version of Inkarnate, so he is able to take advantage of everything the service has to offer. Once you have the full version of the software, it greatly expands the number of textures, icons, assets, and styles available to you, and that is Ben's favorite thing about it: just the wide variety of different options available.
 
-**_What is one thing you wish you could change about the software?_**
+- **_What is one thing you wish you could change about the software?_**
 
 The only thing that Sam wishes Dungeon Scrawl had that they don't have currently is some more options for background textures such as grass, stone, or lava, as they only really support the basic white or paper blank background colors.
 
