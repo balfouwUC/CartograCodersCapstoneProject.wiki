@@ -8,5 +8,14 @@ I did not receive as many responses to my Google form as I was hoping for. At th
 
 The main responses for what participants used mapmaking softwares for were: Dungeons & Dragons (or other TTRPGs) campaigns, personal worldbuilding projects, and novel writing. The participants used a wide range of mapamking softwares, some built specifically for mapmaking such as Inkarnate and Dungeons Scrawl, while some participants used more generalized drawing softwares such as Krita and Medibang. The participants enjoy the simplicity and versatility in their favorite products, while wishing they had access to some more customization. Learning from these responses, we should ensure that out interface is simple and easily usable, and ensuire that we add in as much customization for each drawing/labeling tool as we can and makes sense.
 
-### In-Person Interviews
+### In-Person Interview
 
+For the In-Person Interview, I sat down with my friend Sam and first asked him a series of questions related to mapmaking software. The questions and his answers have been summarized (I conducted this interview in person and did not record it, but took notes on his responses).
+
+_What do you use mapmaking software for?_
+
+Sam uses mapmaking software mostly for 
+
+_What mapmaking softwares do you use the most, and what do you use them for?_
+
+Sam uses a couple of different mapmaking tools depending on what he is looking to make. If he is currently making a world or regional map, he will most often use Inkarnate. However, if he is looking to make a battle map
