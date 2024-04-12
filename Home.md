@@ -145,6 +145,7 @@ There have not been any purchases made for this project, nor do we foresee there
 
 **Evidence of Work**
 *William*
+*Semester 1*
 - *Assignments 1-9*- 10 hours
 - *Assignment 10*- 2 hours
 - *Project Meetings W Advisor* - 1 hour
@@ -163,7 +164,16 @@ There have not been any purchases made for this project, nor do we foresee there
 - *Beautify Basic Text and Drawing Tools*- 2 hour
 - *Add customizable palettes*- 2 hours
 - *Pan and Zoom Functions*- 2 hours
-- **Total**- 45 hours
+- **Total for Semester 1**- 45 hours
+*Semester 2*
+- *Semester Assignments*- 10 hours
+- *Refactor of Drawing Tools*- 10 hours
+- *Develop Layering Tools*- 20 hours
+- *Code Cleanup*- 3 hours
+- *Application Testing*- 5 hours
+- *Preparing for Design Presentations and Expo*- 5 hours
+- **Total for Semester 2**- 53 hours
+- **Total for the Year**- **98 hours**
 
 **Evidence of Work**
 *Elijah*
