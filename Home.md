@@ -131,9 +131,9 @@ You can find the professional biographies of each of our group members [here](ht
 
 ---
 
-### 9. Budget
+### 9. Summary of Expenses
 
-There have not been any purchases made for this project, nor do we foresee there being any in the future. We have been exclusively been using free software to develop this project.
+We made no purchases over the course of this project. We used free, open-source software such as paper.js over the course of development.
 
 ---
 
