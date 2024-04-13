@@ -2,7 +2,7 @@
 
 ***
 
-# Edit / View
+# Edit / View Page
 
 ***
 
@@ -25,7 +25,7 @@
 # Save
 
 The "Save" button on the Edit page allows the user to save the currently displayed image to the database. Here is a quick look at the Maps table in the database before clicking "Save".
-![](https://imgur.com/D2WYkr1)
+![](https://imgur.com/a/E7NAeSE)
 
 Then we can go to the application and click the "Save" button.
 ![](https://imgur.com/a/YkdS9eD)
