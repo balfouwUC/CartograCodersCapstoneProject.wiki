@@ -189,8 +189,16 @@ We made no purchases over the course of this project. We used free, open-source 
 - *Initial Set Up of MySQL* ~ 2 hours
 - *Getting MySQL Database to connect to the application* ~ 11 hours
 - *Creating Database Structure* ~ 4 hours
-- _*Database work can be found in the TestingDatabase branch of the Github Repository_
-- **Total**: 45 hours
+- _*Database work from Semester 1 can be found in the TestingDatabase branch of the Github Repository_
+- **Semester 1 Total**: ~45 hours
+
+- *Semester Assignments* ~ 5 hours
+- *Adding Download Functionality* ~ 3 hours
+- *Switching to SQL Server, Setting Up New Database* ~ 3 hours
+- *Entity Framework Core Research, Set Up, and Development* ~ 25 hours
+- *Testing Database Functionality* ~ 2 hour
+- *Preparing Design Presentation & Attending Expo* ~ 8 hours
+- **Semester 2 Total**: ~45 hours
 
 **Evidence of Work**
 *Natania*
