@@ -1,4 +1,4 @@
-# Welcome to the CartograCodersCapstoneProject wiki!
+``# Welcome to the CartograCodersCapstoneProject wiki!
 ## Final Design Report
 
 ---
@@ -175,8 +175,11 @@ We made no purchases over the course of this project. We used free, open-source 
 - **Total for Semester 2**- 53 hours
 - **Total for the Year**- **98 hours**
 
+***
+
 **Evidence of Work**
 *Elijah*
+*Semester 1*
 - *Assignments 1-9* ~ 10 hours
 - *Assignment 10* ~ 2 hours
 - *Project Meetings W Advisor* - 1 hour
@@ -192,6 +195,7 @@ We made no purchases over the course of this project. We used free, open-source 
 - _*Database work from Semester 1 can be found in the TestingDatabase branch of the Github Repository_
 - **Semester 1 Total**: ~45 hours
 
+*Semester 2*
 - *Semester Assignments* ~ 5 hours
 - *Adding Download Functionality* ~ 3 hours
 - *Switching to SQL Server, Setting Up New Database* ~ 3 hours
@@ -199,6 +203,8 @@ We made no purchases over the course of this project. We used free, open-source 
 - *Testing Database Functionality* ~ 2 hour
 - *Preparing Design Presentation & Attending Expo* ~ 8 hours
 - **Semester 2 Total**: ~45 hours
+
+***
 
 **Evidence of Work**
 *Natania*
