@@ -122,7 +122,7 @@ You can find our PPT slideshow [here](https://docs.google.com/presentation/d/1lF
 
 ### 7. Expo Poster
 
-You can find our final expo poster here!
+You can find our final expo poster [here](https://mailuc-my.sharepoint.com/:p:/g/personal/balfouwc_mail_uc_edu/EbsUOXNnejxCr9EsvNwIScEB2v5k9qGJuNDtTSGemZ32cg?e=GFnSmj)!
 
 ---
 
