@@ -6,14 +6,15 @@
 1. [Team Details and Abstract](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#1-team-details-and-abstract)
 2. [Project Description](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#2-project-description)
 3. [User Stories and Design Diagrams](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#3-user-stories-and-design-diagrams)
-4. [Project Tasks and Timeline](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#4-project-tasks-and-timeline)
-5. [ABET Concerns Essay](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#5-abet-concerns-essay)
-6. [PPT Slideshow](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#6-ppt-slideshow)
-7. [Expo Poster](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#7-expo-poster)
-8. [Self-Assessment Essays](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#8-self-assessment-essays)
-9. [Professional Biographies](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#9-professional-biographies)
-10. [Budget](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#10-budget)
-11. [Appendix](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#11-appendix)
+4. [User Manual](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#4-user-manual)
+5. [Project Tasks and Timeline](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#5-project-tasks-and-timeline)
+6. [ABET Concerns Essay](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#6-abet-concerns-essay)
+7. [PPT Slideshow](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#7-ppt-slideshow)
+8. [Expo Poster](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#8-expo-poster)
+9. [Self-Assessment Essays](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#9-self-assessment-essays)
+10. [Professional Biographies](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#10-professional-biographies)
+11. [Budget](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#11-budget)
+12. [Appendix](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#12-appendix)
 ---
 ### 1. Team Details and Abstract
   - William Balfour
@@ -61,7 +62,13 @@ _Design 2:_ Below is a basic mockup of what the map creation page could look lik
 
 ---
 
-### 4. Project Tasks and Timeline
+### 4. User Manual
+
+You can see our full User Manual here!
+
+---
+
+### 5. Project Tasks and Timeline
 
 _**Task List:**_
 - Research existing types of mapmaking and design softwares - Eli
@@ -108,43 +115,43 @@ _Natania:_ Test the drawing and layering tools - 5% Determine the way that files
 
 ---
 
-### 5. ABET Concerns Essay
+### 6. ABET Concerns Essay
 
 For the most part, we believe our project, a mapmaking software, will not have too many legal, ethical, or environmental concerns. It will be a simple software for anyone to use individually that will not contain any kind of file sharing, cross-user interactions, or great resource-heavy maintenance. However, every project, no matter the size, has to come with some kind of constraints. First of all, we are a group of college students, so we are heavily restricted in what kind of software and tools we can use in developing this project. We will need to use only free-to-use languages, software, and tools to create the product. Additionally, we need to be aware of the possible security risks, because the software will involve uploading and downloading files. So while for the most part there is little risk in our software, we will need to be thoughtful about how we implement those features and where possible intrusion points might be. Finally, our final product could be considered a public service, since it will be free and open to anyone to use. Because of this, we need to make sure that the software is easy to use, accessible, and culturally sensitive to any possible users. Overall, we believe our project’s biggest constraint is time and effort, but we also have to take into account the possible economic, social, and security constraints that may arise.
 
 ---
 
-### 6. PPT Slideshow
+### 7. PPT Slideshow
 
 You can find our PPT slideshow [here](https://docs.google.com/presentation/d/1lFoAVyc0yNJFEMrHbqUJi_CA0COhQqvR69qh0hNYpkI/present?slide=id.p)!
 
 ---
 
-### 7. Expo Poster
+### 8. Expo Poster
 
 You can find our final expo poster [here](https://mailuc-my.sharepoint.com/:p:/g/personal/balfouwc_mail_uc_edu/EbsUOXNnejxCr9EsvNwIScEB2v5k9qGJuNDtTSGemZ32cg?e=GFnSmj)!
 
 ---
 
-### 8. Self-Assessment Essays
+### 9. Self-Assessment Essays
 
 You can find each of our Self-Assessment Essays [here](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki/Self%E2%80%90Assessment-Essays)!
 
 ---
 
-### 9. Professional Biographies
+### 10. Professional Biographies
 
 You can find the professional biographies of each of our group members [here](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki/Professional-Biographies)!
 
 ---
 
-### 10. Summary of Expenses
+### 11. Summary of Expenses
 
 We made no purchases over the course of this project. We used free, open-source software such as paper.js over the course of development.
 
 ---
 
-### 11. Appendix
+### 12. Appendix
 **References**
 - [paper.js](http://paperjs.org/)
 - [ASP.NET v6](https://learn.microsoft.com/en-us/aspnet/core/?view=aspnetcore-8.0)
