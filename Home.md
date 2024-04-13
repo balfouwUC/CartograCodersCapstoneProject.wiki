@@ -9,10 +9,11 @@
 4. [Project Tasks and Timeline](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#4-project-tasks-and-timeline)
 5. [ABET Concerns Essay](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#5-abet-concerns-essay)
 6. [PPT Slideshow](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#6-ppt-slideshow)
-7. [Self-Assessment Essays](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#7-self-assessment-essays)
-8. [Professional Biographies](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#8-professional-biographies)
-9. [Budget](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#9-budget)
-10. [Appendix](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#10-appendix)
+7. [Expo Poster](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#7-expo-poster)
+8. [Self-Assessment Essays](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#8-self-assessment-essays)
+9. [Professional Biographies](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#9-professional-biographies)
+10. [Budget](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#10-budget)
+11. [Appendix](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki#11-appendix)
 ---
 ### 1. Team Details and Abstract
   - William Balfour
@@ -119,25 +120,31 @@ You can find our PPT slideshow [here](https://docs.google.com/presentation/d/1lF
 
 ---
 
-### 7. Self-Assessment Essays
+### 7. Expo Poster
+
+You can find our final expo poster here!
+
+---
+
+### 8. Self-Assessment Essays
 
 You can find each of our Self-Assessment Essays [here](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki/Self%E2%80%90Assessment-Essays)!
 
 ---
 
-### 8. Professional Biographies
+### 9. Professional Biographies
 
 You can find the professional biographies of each of our group members [here](https://github.com/balfouwUC/CartograCodersCapstoneProject/wiki/Professional-Biographies)!
 
 ---
 
-### 9. Summary of Expenses
+### 10. Summary of Expenses
 
 We made no purchases over the course of this project. We used free, open-source software such as paper.js over the course of development.
 
 ---
 
-### 10. Appendix
+### 11. Appendix
 **References**
 - [paper.js](http://paperjs.org/)
 - [ASP.NET v6](https://learn.microsoft.com/en-us/aspnet/core/?view=aspnetcore-8.0)
