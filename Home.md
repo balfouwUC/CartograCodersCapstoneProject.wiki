@@ -1,4 +1,4 @@
-``# Welcome to the CartograCodersCapstoneProject wiki!
+# Welcome to the CartograCodersCapstoneProject wiki!
 ## Final Design Report
 
 ---
