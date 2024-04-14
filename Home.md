@@ -222,7 +222,15 @@ We made no purchases over the course of this project. We used free, open-source 
 
 **Evidence of Work**
 *Natania*
-- *Assignments 1-9* ~ 10 Hours
+- *Semester 1 Assignments* ~ 10 hours
+- *Semester 2 Assignments* ~ 5 hours
 - *Project Meetings with Advisor* - 2 hours
-- *Project Meetings with Group* - 3 hours
-- *(Most of this semester's work is slated to be completed throughout the month of December, will be updated as progression is made)*
+- *Project Meetings with Group* - 5 hours
+- *Research into Paper.js functionality* ~ 12 hours
+- *Learning HTML structure* ~ 5 hours 
+- *Relearning Javascript structures* ~ 3 hours
+- *Development on file input systems* ~ 20 hours
+- *Development on file output systems* ~ 5 hours
+- *Preparing my PC and software to run the program* ~ 15 hours
+- *Final Expo ~ 8 hours
+- **Total**: ~90 hours
