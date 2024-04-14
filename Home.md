@@ -64,7 +64,7 @@ _Design 2:_ Below is a basic mockup of what the map creation page could look lik
 
 ### 4. User Manual
 
-You can see our full User Manual here!
+You can see our full User Manual [here](https://github.com/balfouwUC/CartograCodersCapstoneProject/blob/main/GettingStarted.md)!
 
 ---
 
